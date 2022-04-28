@@ -5,7 +5,9 @@ _Description_:
 
 _Reason_:
 
-_Fix_:
+_Potential Fixes_:
+
+_Status_:
 
 
 ***
@@ -24,8 +26,10 @@ _Reason_:
 
 Some API calls happen during the build time, which causes the build to fail. These calls most likely happen in Methods `getStaticProps` or `getStaticPaths`. The methods get called in multiple Components and are in part dependent on other Methods
 
-_Fix_:  
+_Potential Fixes_:  
 
 StackOverflow: https://stackoverflow.com/questions/66202840/fetch-error-when-building-next-js-static-website-in-production
+
+_Status_: Not fixed
 
 
