@@ -1,4 +1,17 @@
 ### A compilation of known Errors and bugs that might pop up while using this project
+* **Template for new Errors**
+
+_Description_:
+
+_Reason_:
+
+_Fix_:
+
+
+***
+
+
+
 *  **Building the frontend fails, if backend is not running**
 
 _Description_: 
