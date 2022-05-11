@@ -6,6 +6,9 @@ Backend
   * add dependencies
   * add build command
   * add tests
+3. add first tests
+  * add test dependency
+  * add tests für REST API
 
 Frontend
 1. Clean code
