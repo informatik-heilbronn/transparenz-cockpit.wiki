@@ -11,6 +11,6 @@ Frontend
 1. Clean code
 2. Remove dependency to a runing backend while building
 3. Setup pipeline
-* * add dependencies
-* * add build command
-* * add tests
+* add dependencies
+* add build command
+* add tests
