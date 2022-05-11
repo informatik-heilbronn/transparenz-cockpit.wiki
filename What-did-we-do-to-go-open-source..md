@@ -1,11 +1,11 @@
 Backend
 1. Clean code 
-* * remove unnessesary documentation
-* * optimise code
+* remove unnessesary documentation
+* optimise code
 2. Setup pipeline
-* * add dependencies
-* * add build command
-* * add tests
+* add dependencies
+* add build command
+* add tests
 
 Frontend
 1. Clean code
