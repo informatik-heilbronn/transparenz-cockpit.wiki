@@ -80,8 +80,8 @@ After you have done all the preparations, open CMD, navigate to the project fold
 ```
 
 
-### Frontend Setup
 # Frontend Setup
+
 In order to compile all code and setup all dependencies required to render the website data, a few installation steps are necessary.
 First, if not already installed, you will need to install the following components on your local OS:
 * Node.js
@@ -89,14 +89,14 @@ First, if not already installed, you will need to install the following componen
 
 Node.js allows you to compile and run a JavaScript project. Necessary, as nearly all parts that make up the frontend are written in JavaScript. NPM on the other hand (which stands Node Package Manager) is an environment that provides, among other applications, tools to run, build and test JavaScript components. For this reason it is used in combination with Node.
 
-### Installation for Windows
+## Installation for Windows
 Node.js can be downloaded from the browser. Following this link https://nodejs.org/en/download/ download the latest version of Node.js. Follow the description on the website and of the installer during the installation. The NPM is included as well.
 After accepting terms and conditions and finishing the installation, check wether Node has been installed properly by checking its version in the command line:
 ```sh
 node -v
 ```
 
-### Installation for Ubuntu
+## Installation for Ubuntu
 For Ubuntu systems there are different ways to perform the installation. Here the most direct way through the terminal will be shown. Open the terminal and type the following:
 ```sh
 sudo apt update
@@ -108,14 +108,14 @@ nodejs --version
 ```
 This should output the version number of the currently installed node version. If any problems should occur during the process, refer to this website https://linuxize.com/post/how-to-install-node-js-on-ubuntu-20-04/. Here alternative methods are also presented to install Node.js and NPM.
 
-### Clone Project
+## Clone Project
 After this, the next step is to clone this project in order to have all necessary code and resources for building the frontend locally. Just like for the backend setup, you can either download the project's .zip or clone it via the
 ```sh
    git clone https://github.com/informatik-heilbronn/transparenz-cockpit
 ```
 command.
 
-### Build and Run
+## Build and Run
 Next you'll have to open the command line again. For Windows open either git or Powershell. For Ubuntu the normal terminal will do. Head into the directory of the cloned project with
 ```sh
 cd <project directory>
