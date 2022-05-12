@@ -2,7 +2,7 @@
 
 
 # Backend
-## Unit Tests
+## JUnit Tests
 ### Test Coverage
 
 ### NamingConvention and Directory
