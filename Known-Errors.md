@@ -30,6 +30,6 @@ _Potential Fixes_:
 
 StackOverflow: https://stackoverflow.com/questions/66202840/fetch-error-when-building-next-js-static-website-in-production
 
-_Status_: Not fixed
+_Status_: fixed
 
 
