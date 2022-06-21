@@ -26,11 +26,6 @@ In summary, a form consists of many groups, each of which consists of individual
 Each of these attributes is also carried over to the backend, where dedicated classes then access them to finally map the entire object to a DB-entry.
 In assembling HTML-SpecificComponent (this is the field) in `HomePage()`, one can notice there are calls such as `OptionDecide()`, `DisDecide()` (for "disable") and `LabDecide()` for how to display the field's label. Each of these function's accepts as a parameter a filed object. Then by reading the `modifiers` attribute the method decides for ex. whether the field is a "REQUIRED" field or not, based on which the field is then marked as such.
 
-Potential improvements.
-passing data to backend (ProjectReportSBMapper)
-fillUp: new/modified inputs
-Optimization: no more 'value' attr; only submit change inst. of entire form; client-side caching?
-
 ## Form Submission to Backend
 After `HomePage()` is run, the user can interact with the displayed field, this is, edit them. After filling up the form, the user clicks on the Speichern-(Save)-button, which triggers a call of `fillUp()`. The `fillUp()` method is responsible for applying the changes made by the user to the form. In particular this means that individual fields get update by the given value, ultimately altering the originally obtained template (some default values are updated with those passed or selected by the user). The following code snippet is an extract of `fillUp()` which showcases this procedure of updating values.
 
