@@ -10,4 +10,6 @@ The initially loaded form is therefor a template of groups, each containing seve
 
 The map()-function is equivalent to an iteration over the object it is called upon. Here the call is `groups.map()`, where `groups` is an array. The map()-function iterates over all the array's values and alters them according to the given function parameter (`map(function)`, for further understanding you may refer to the JavaScript reference). After iterating, map() returns a new array with the modified values, however leaving `groups` unchanged. `groups` itself is a property of `allData` and contains, as the name suggests, the data of a single group (fields and further attributes such as identifiers and flags). Right after it another iteration occurs, this time within a single group object, here named `dataOut`. Within this block several data gets extracted from `dataOut` which is used to assemble HTML-elements which ultimately make up the new form the user can edit. The picture below shows conceptually a full expansion of `allData`.
 
+
+
 Potential improvements.
