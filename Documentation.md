@@ -10,6 +10,17 @@ The initially loaded form is therefor a template of groups, each containing seve
 
 The map()-function is equivalent to an iteration over the object it is called upon. Here the call is `groups.map()`, where `groups` is an array. The map()-function iterates over all the array's values and alters them according to the given function parameter (`map(function)`, for further understanding you may refer to the JavaScript reference). After iterating, map() returns a new array with the modified values, however leaving `groups` unchanged. `groups` itself is a property of `allData` and contains, as the name suggests, the data of a single group (fields and further attributes such as identifiers and flags). Right after it another iteration occurs, this time within a single group object, here named `dataOut`. Within this block several data gets extracted from `dataOut` which is used to assemble HTML-elements which ultimately make up the new form the user can edit. The picture below shows conceptually a full expansion of `allData`.
 
+![allData data structuring](https://github.com/informatik-heilbronn/transparenz-cockpit/blob/main/documentation/frontend/images/allData.PNG)
+
+In summary, a form consists of many groups, each of which consists of individual attributes and many fields, each of which consist of a number of indiv. attributes. Following a short overview about a field-object will be given, such to clarify the meaning of each property and how it is used.
+
+- `number`: a label of the field specifying its position and category (or subcategory) within the list of fields of the group. Ex.: "0", "1.a", "1.b"<br/>
+- `name`: like `number`, serves as a descriptor of the field<br/>
+- `inputType`: a string specifying the type of the field. There are a total of 4 different types being: 'SINGLE_INPUT', 'MULTI_INPUT', - 'SELECT_SINGLE_INPUT' and 'SELECT_MULTI_INPUT'. The `HomePage()`-function selects and sets the corresponding HTML-field based on this attribute<br/>
+- `type`: specifies the input type of the data the field holds. Could be for ex. an integer, a string or a date<br/>
 
 
 Potential improvements.
+passing data to backend (ProjectReportSBMapper)
+fillUp: new/modified inputs
+Optimization: no more 'value' attr; only submit change inst. of entire form; client-side caching?
