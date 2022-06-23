@@ -18,3 +18,13 @@ These mappers reach a code length of more than 100 lines, in which the nesting o
 In addition, when the data is received from the frontend to the backend, the complete template of the report is sent, which results in a very large amount of data being exchanged.
 
 ## Approach and implementation of the new data structure
+
+![](https://github.com/informatik-heilbronn/transparenz-cockpit/blob/main/documentation/plantUML/new_backend_datastructure.svg)
+
+_Figure 3: New backend data structure_
+
+The planning of the new data structures was based on the data structure of a report in the database. The approach was to gradually change the data structure in small steps. The remaining code in the system was adjusted between the steps to ensure that no functionalities failed and that the overview of the code was not lost. A major change was to combine the various input classes into one general input class. The possible input types are therefore determined by a variable instead of several classes. This variable is located as "InputType" in the BaseInput class.
+
+The previous input classes (Figure 1) were simply combined into the input class. This summary alone provided a better overview of the structure and made the process easier. This change already enabled a shorter implementation of the mapper classes. In addition, it became possible to remove the large number of restrictions, after which the mappers became even more compact. The flexibility of the data structure has also been restored. This was done by removing all hardcoded checks in the mappers. This made the system agile and easily adaptable to new changes.
+
+The report properties name, ID and group were moved from the old group class (Figure 1) to the main class "ProjectReportTemplate" and the system was thus further smoothed. The old group class has been updated to a section class.
