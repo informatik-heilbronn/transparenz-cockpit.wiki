@@ -48,7 +48,7 @@ The following sequence diagram shows the current processing of the template data
 As you can see the current implementation uses the template object to fill out the form. After editing and saving the form the method 
 "fillUp()" is called. Currently, this method iterates through the whole template data. However, the new backend structure allows us to
 specify and precisely change the required data. For instance, it is not required anymore to send the whole template object back to the backend when
-only a couple of values have been changed. Instead only the "changed" data is sent back to the backend. This leads us to a new way of sending back the data, by selecting the specific value that has been changed. This can be realized by creating an object which stores all the changed values.
+only a couple of values have been changed. Instead only the changed data is sent back to the backend. This leads us to a new way of sending back the data, by selecting the specific value that has been changed. This can be realized by creating an object which stores all the changed values.
 A way of implementation may look like this: in the method "fillUp()" instead of overwriting the changed value as is the case now, the value will be stored in a new array e.g. by pushing 
 "allData > groups > fields > attr" into the new array. To check if a value has changed simply check if the template value doesn't equal the passed value anymore e.g. if groups.fields.value !== value.
 Subsequently, the new array will be sent back to the backend where it will be processed further.
