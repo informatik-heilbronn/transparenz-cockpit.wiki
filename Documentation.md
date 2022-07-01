@@ -40,3 +40,15 @@ A further optimization, motivated mainly by the current implementation of the ba
 Further it may also make sense to simplify the overall structure of a template's data. Currently as the above picture shows, the template data is nested several times, where one has to go through 'data > groups > fields > attr' to access a field's attribute. Instead a conceivable idea would be to reduce the nesting to 3 or 2 levels, even if that means to have more attributes on a single level.
 
 Lastly an improvement that doesn't optimize a process or alter any behavior, but is rather improves coding style. Right now `fillUp()` gets called right after the user clicks "Speichern". After the "filling up" is done the user gets prompted to either confirm the action of saving, or decline it. Here it would be better if the user gets prompted first, and only after confirmation the actual fill up should be performed. The order of these events can be easily changed in `fillUp()`.
+
+The following sequence diagram shows the current processing of the template data. 
+
+![structureOld](https://user-images.githubusercontent.com/58659270/176891370-093d7905-7ee4-4f35-b29e-cded6dac2522.JPG)
+
+As you can see the current implementation uses the template object to fill out the form. After editing and saving the form the method 
+"fillUp()" is called. Currently, this method iterates through the whole template data. However, the new backend structure allows us to
+specify and precisely change the required data. For instance, it is not required anymore to send the whole template object back to the backend when
+only a couple of values have been changed. Instead only the "changed" data is sent back to the backend. This leads us to a new way of sending back the data, by selecting the specific value that has been changed. This can be realized by creating an object which stores all the changed values.
+A way of implementation may look like this: in the method "fillUp()" instead of overwriting the changed value as is the case now, the value will be stored in a new array e.g. by pushing 
+"allData > groups > fields > attr" into the new array. To check if a value has changed simply check if the template value doesn't equal the passed value anymore e.g. if groups.fields.value !== value.
+Subsequently, the new array will be sent back to the backend where it will be processed further.
